@@ -1,0 +1,485 @@
+/* General page */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #eef4fa;
+    color: #243449;
+}
+
+/* Main page layout */
+.registration-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: stretch;
+    padding: 35px;
+    gap: 0;
+}
+
+/* Left hospital branding panel */
+.hospital-panel {
+    width: 40%;
+    min-height: 750px;
+    padding: 40px;
+    background: linear-gradient(145deg, #075985, #123b70);
+    color: white;
+    border-radius: 16px 0 0 16px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+.hospital-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.medical-cross {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    color: #0875b9;
+    border-radius: 12px;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.hospital-welcome {
+    margin-top: 110px;
+    margin-bottom: 30px;
+}
+
+.welcome-label {
+    color: #a9dff5;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hospital-welcome h1 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin: 20px 0;
+    color: white;
+}
+
+.hospital-description {
+    color: #d9eaf5;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.hospital-highlight {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px;
+    margin-top: 35px;
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+}
+
+.highlight-icon {
+    font-size: 28px;
+    color: #a9e6ff;
+}
+
+.hospital-highlight strong {
+    font-size: 14px;
+}
+
+.hospital-highlight p {
+    margin-bottom: 0;
+    font-size: 12px;
+    color: #d9eaf5;
+}
+
+.hospital-footer {
+    color: #c6dfef;
+    font-size: 12px;
+    margin-top: auto;
+}
+
+/* Right registration panel */
+.registration-panel {
+    width: 65%;
+    padding: 40px 50px;
+    background: white;
+    border-radius: 0 16px 16px 0;
+    box-shadow: 0 8px 30px rgba(20, 60, 100, 0.08);
+}
+
+.registration-heading {
+    margin-bottom: 25px;
+}
+
+.form-label {
+    color: #0875b9;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.registration-heading h2 {
+    margin: 8px 0;
+    color: #183b60;
+    font-size: 28px;
+}
+
+.registration-heading > p:last-child {
+    color: #77869a;
+    font-size: 14px;
+}
+
+/* Form grid */
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px 22px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+/* Labels */
+.form-group label {
+    margin-bottom: 8px;
+    color: #344b63;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Inputs */
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 13px;
+    border: 1px solid #d5dfeb;
+    border-radius: 7px;
+    background: #fbfdff;
+    color: #263b50;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    transition: 0.2s ease;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #1685c5;
+    box-shadow: 0 0 0 3px rgba(22, 133, 197, 0.12);
+    background: white;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #9aa8b7;
+}
+
+/* Password field */
+.password-field {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.password-field input {
+    flex: 1;
+    min-width: 0;
+}
+
+.toggle-password {
+    padding: 11px 10px;
+    border: 1px solid #c8ddeb;
+    border-radius: 7px;
+    background: #eaf5fc;
+    color: #0875b9;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.toggle-password:hover {
+    background: #d8edfa;
+}
+
+/* Password strength */
+.password-strength {
+    margin: 6px 0 0;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.password-strength.weak {
+    color: #dc2626;
+}
+
+.password-strength.medium {
+    color: #d97706;
+}
+
+.password-strength.strong {
+    color: #15803d;
+}
+
+/* Action buttons */
+.registration-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.registration-buttons button {
+    padding: 13px 18px;
+    border: none;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.register-button {
+    flex: 2;
+    background: #0875b9;
+    color: white;
+}
+
+.register-button:hover {
+    background: #075985;
+}
+
+.clear-button {
+    flex: 1;
+    background: #edf2f7;
+    color: #43566b;
+}
+
+.clear-button:hover {
+    background: #dce5ef;
+}
+
+/* Login link */
+.login-link {
+    margin-top: 22px;
+    text-align: center;
+    font-size: 13px;
+    color: #68788a;
+}
+
+.login-link span {
+    color: #0875b9;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-link span:hover {
+    text-decoration: underline;
+}
+
+/* Privacy note */
+.privacy-note {
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #e8edf3;
+    color: #8997a7;
+    text-align: center;
+    font-size: 11px;
+}
+
+/* Tablet layout */
+@media (max-width: 950px) {
+    .registration-page {
+        padding: 20px;
+    }
+
+    .hospital-panel {
+        width: 30%;
+        padding: 25px;
+    }
+
+    .registration-panel {
+        width: 70%;
+        padding: 30px;
+    }
+
+    .hospital-logo {
+        font-size: 16px;
+    }
+
+    .hospital-welcome h1 {
+        font-size: 32px;
+    }
+}
+
+/* Mobile layout */
+@media (max-width: 650px) {
+    .registration-page {
+        flex-direction: column;
+        padding: 12px;
+    }
+
+    .hospital-panel {
+        width: 100%;
+        min-height: auto;
+        padding: 25px;
+        border-radius: 12px 12px 0 0;
+    }
+
+    .hospital-welcome {
+        margin: 30px 0;
+    }
+
+    .hospital-welcome h1 {
+        font-size: 30px;
+    }
+
+    .hospital-footer {
+        margin-bottom: 0;
+    }
+
+    .registration-panel {
+        width: 100%;
+        padding: 25px 20px;
+        border-radius: 0 0 12px 12px;
+    }
+
+    .registration-heading h2 {
+        font-size: 24px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .full-width {
+        grid-column: auto;
+    }
+
+    .registration-buttons {
+        flex-direction: column;
+    }
+}
+/* Inline validation error messages */
+.error-message {
+    display: block;
+    color: #dc2626;
+    font-size: 11px;
+    margin-top: 5px;
+    line-height: 1.4;
+}
+
+/* Red border when a field has an error */
+.form-group .input-error {
+    border-color: #dc2626;
+    background-color: #fffafa;
+}
+
+/* Error border when the user focuses the field */
+.form-group .input-error:focus {
+    border-color: #dc2626;
+    box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.10);
+}
+/* Terms and Conditions section */
+
+.terms-section {
+    margin-top: 20px;
+}
+
+.terms-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    font-size: 13px;
+    font-weight: normal;
+    line-height: 1.6;
+    cursor: pointer;
+}
+
+.terms-label input {
+    width: 16px;
+    height: 16px;
+    margin-top: 3px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.terms-label a {
+    color: #075985;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.terms-label a:hover {
+    text-decoration: underline;
+}
+/* Terms and Conditions / Privacy Policy pages */
+
+.policy-page {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 35px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    color: #333333;
+    line-height: 1.7;
+}
+
+.policy-page h1 {
+    color: #1769aa;
+    margin-bottom: 20px;
+}
+
+.policy-page h2 {
+    color: #1769aa;
+    font-size: 18px;
+    margin-top: 22px;
+    margin-bottom: 8px;
+}
+
+.policy-page p {
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.policy-page a {
+    display: inline-block;
+    margin-top: 25px;
+    color: #1769aa;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.policy-page a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    .policy-page {
+        margin: 20px 12px;
+        padding: 22px;
+    }
+}
